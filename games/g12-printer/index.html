@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>תעלומת המדפסת · The Printer Mystery</title>
+<meta name="description" content="משחק אוצר מילים באנגלית עם תעלומה: מי החליף את הדיו במדפסות המזון של 2050? My Printer Is Cooking Dinner, כיתה י״ב, 4 יח״ל.">
+<meta property="og:title" content="תעלומת המדפסת · The Printer Mystery">
+<meta property="og:description" content="משחק אוצר מילים באנגלית עם תעלומה, לכיתה י״ב. מי החליף את הדיו לפני פסגת המזון העולמית?">
+<meta property="og:url" content="https://inbal-printer-mystery.sites.tab.bot/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FAF9F6">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="index.html#main">דילוג לתוכן</a>
+<div class="sky" aria-hidden="true"><span class="star s1"></span><span class="star s2"></span><span class="star s3"></span><span class="star s4"></span><span class="star s5"></span><span class="cloud c1"></span><span class="cloud c2"></span></div>
+<header class="topbar" id="topbar">
+  <button class="iconbtn" id="homeBtn" type="button" aria-label="למסך הראשי"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg></button>
+  <div class="flightbar" id="flightbar" hidden>
+    <div class="fb-label"><span id="fbTitle"></span><span class="fb-time" id="fbTime"></span></div>
+    <div class="fb-track"><div class="fb-fill" id="fbFill"></div><span class="fb-plane" id="fbPlane"></span></div>
+  </div>
+  <div class="score" id="scoreBox" hidden><span id="scoreNum">0</span> נק׳</div>
+  <button class="iconbtn" id="sndBtn" type="button" aria-pressed="true" aria-label="הקראה"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg></button>
+  <button class="iconbtn" id="fsBtn" type="button" aria-label="מסך מלא"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6"/><path d="M21 9V3h-6"/><path d="M3 15v6h6"/><path d="M21 15v6h-6"/></svg></button>
+</header>
+<main id="main" tabindex="-1">
+  <noscript><p class="card">כדי לשחק צריך להפעיל JavaScript בדפדפן.</p></noscript>
+  <div id="app"></div>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<footer class="credit">נוצר ע״י ענבל אליאב בעזרת בינה מלאכותית</footer>
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
